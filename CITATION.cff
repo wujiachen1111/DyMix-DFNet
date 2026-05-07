@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the DyMix-DFNet paper."
+title: "DyMix-DFNet: Adaptive Receptive Field Modeling and Detail-Preserving Feature Fusion for Lightweight Power Inspection Defect Detection"
+authors:
+  - family-names: Wu
+    given-names: Junhao
+  - family-names: Zhao
+    given-names: Xuran
+repository-code: "https://github.com/<your-org>/DyMix-DFNet"
+license: AGPL-3.0
+keywords:
+  - object detection
+  - power inspection
+  - YOLO
+  - dynamic convolution
+  - feature fusion

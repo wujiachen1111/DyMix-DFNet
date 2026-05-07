@@ -1,0 +1,12 @@
+DyMix-DFNet
+
+This repository contains modifications to Ultralytics YOLO for the DyMix-DFNet paper.
+
+Upstream project:
+  Ultralytics YOLO
+  https://github.com/ultralytics/ultralytics
+  https://www.ultralytics.com/license
+
+The vendored Ultralytics source files retain their original AGPL-3.0 license headers. New DyMix-DFNet modifications are distributed under the same AGPL-3.0 license for compatibility with the upstream codebase.
+
+The power inspection dataset, trained checkpoints, paper drafts, generated figures, and experiment run directories are not included in this repository.

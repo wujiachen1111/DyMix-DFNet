@@ -1,0 +1,15 @@
+path: datasets/power_inspection
+train: train/images
+val: val/images
+
+nc: 8
+
+names:
+  - insulator
+  - insulator_stringdroptest
+  - insulator_breakage
+  - insulator_flashover
+  - damper
+  - damper_corrode
+  - damper_breakage
+  - nest
