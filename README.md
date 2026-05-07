@@ -18,7 +18,7 @@ The paper names and code symbols use the following mapping:
 ## Installation
 
 ```bash
-git clone <repo-url> DyMix-DFNet
+git clone https://github.com/wujiachen1111/DyMix-DFNet.git
 cd DyMix-DFNet
 python -m venv .venv
 source .venv/bin/activate

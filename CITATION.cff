@@ -6,7 +6,7 @@ authors:
     given-names: Junhao
   - family-names: Zhao
     given-names: Xuran
-repository-code: "https://github.com/<your-org>/DyMix-DFNet"
+repository-code: "https://github.com/wujiachen1111/DyMix-DFNet"
 license: AGPL-3.0
 keywords:
   - object detection
